@@ -1,0 +1,25 @@
+{
+  "musicas": {
+    "mapas": {
+      "campus.tmj": "musica_mapa.wav",
+      "interior_teste.tmj": "musica_mapa.wav",
+      "praca_inicial.tmj": "musica_mapa.wav",
+      "praca_dois_irmaos.tmj": "musica_mapa.wav"
+    },
+    "batalha_treinador": "musica_batalha.wav",
+    "batalha_selvagem": "musica_batalha.wav"
+  },
+  "efeitos": {
+    "cursor": "cursor.wav",
+    "confirmar": "confirmar.wav",
+    "voltar": "voltar.wav",
+    "porta": "porta.wav",
+    "golpe": "golpe.wav",
+    "golpe_super_efetivo": "super_efetivo.wav",
+    "golpe_pouco_efetivo": "pouco_efetivo.wav",
+    "desmaio": "desmaio.wav",
+    "captura": "captura.wav",
+    "vitoria": "vitoria.wav",
+    "salvar": "salvar.wav"
+  }
+}

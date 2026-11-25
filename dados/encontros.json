@@ -1,0 +1,80 @@
+{
+  "chance_padrao": 10,
+  "mapas": {
+    "campus.tmj": {
+      "chance": 12,
+      "criaturas": [
+        [
+          "wurmple",
+          2,
+          4,
+          80
+        ],
+        [
+          "treecko",
+          3,
+          5,
+          20
+        ]
+      ]
+    },
+    "praca_inicial.tmj": {
+      "chance": 12,
+      "criaturas": [
+        [
+          "wurmple",
+          2,
+          4,
+          80
+        ],
+        [
+          "treecko",
+          3,
+          5,
+          20
+        ]
+      ]
+    },
+    "praca_dois_irmaos.tmj": {
+      "chance": 12,
+      "criaturas": [
+        [
+          "sceptile",
+          50,
+          52,
+          1
+        ],
+        [
+          "salamence",
+          50,
+          52,
+          1
+        ],
+        [
+          "sharpedo",
+          50,
+          52,
+          1
+        ],
+        [
+          "flygon",
+          50,
+          52,
+          1
+        ],
+        [
+          "aggron",
+          50,
+          52,
+          1
+        ],
+        [
+          "manectric",
+          50,
+          52,
+          1
+        ]
+      ]
+    }
+  }
+}

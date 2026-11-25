@@ -1,0 +1,63 @@
+{
+ "hp_verde": {
+  "borda": [
+   0,
+   146,
+   0
+  ],
+  "cheio": [
+   24,
+   195,
+   32
+  ]
+ },
+ "hp_amarelo": {
+  "borda": [
+   178,
+   105,
+   8
+  ],
+  "cheio": [
+   251,
+   178,
+   0
+  ]
+ },
+ "hp_vermelho": {
+  "borda": [
+   170,
+   48,
+   56
+  ],
+  "cheio": [
+   251,
+   89,
+   40
+  ]
+ },
+ "hp_vazio": {
+  "sombra": [
+   186,
+   186,
+   186
+  ],
+  "cheio": [
+   251,
+   251,
+   251
+  ]
+ },
+ "exp": {
+  "borda": [
+   48,
+   97,
+   219
+  ],
+  "cheio": [
+   73,
+   146,
+   251
+  ]
+ },
+ "regra": "verde acima de 50%, amarelo de 20% a 50%, vermelho abaixo de 20% (como nos jogos)"
+}

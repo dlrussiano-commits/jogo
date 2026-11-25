@@ -1,0 +1,182 @@
+{
+  "pancada": {
+    "nome": "Pancada",
+    "tipo": "Normal",
+    "poder": 40,
+    "precisao": 100,
+    "pp": 35,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "arranhao": {
+    "nome": "Arranhão",
+    "tipo": "Normal",
+    "poder": 40,
+    "precisao": 100,
+    "pp": 35,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "absorver": {
+    "nome": "Absorver",
+    "tipo": "Planta",
+    "poder": 20,
+    "precisao": 100,
+    "pp": 25,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "ataque_rapido": {
+    "nome": "Ataque Rápido",
+    "tipo": "Normal",
+    "poder": 40,
+    "precisao": 100,
+    "pp": 30,
+    "prioridade": 1,
+    "gasta_pp": true
+  },
+  "investida": {
+    "nome": "Investida",
+    "tipo": "Normal",
+    "poder": 40,
+    "precisao": 95,
+    "pp": 35,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "ferrao": {
+    "nome": "Ferrão",
+    "tipo": "Veneno",
+    "poder": 15,
+    "precisao": 100,
+    "pp": 35,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "picada": {
+    "nome": "Picada",
+    "tipo": "Inseto",
+    "poder": 35,
+    "precisao": 100,
+    "pp": 30,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "folha_navalha": {
+    "nome": "Folha Navalha",
+    "tipo": "Planta",
+    "poder": 55,
+    "precisao": 95,
+    "pp": 25,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "jato_dagua": {
+    "nome": "Jato d'Água",
+    "tipo": "Água",
+    "poder": 45,
+    "precisao": 100,
+    "pp": 25,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "brasa": {
+    "nome": "Brasa",
+    "tipo": "Fogo",
+    "poder": 40,
+    "precisao": 100,
+    "pp": 25,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "choque_do_trovao": {
+    "nome": "Choque do Trovão",
+    "tipo": "Elétrico",
+    "poder": 50,
+    "precisao": 95,
+    "pp": 20,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "sopro_dragao": {
+    "nome": "Sopro do Dragão",
+    "tipo": "Dragão",
+    "poder": 60,
+    "precisao": 100,
+    "pp": 20,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "ataque_asa": {
+    "nome": "Ataque de Asa",
+    "tipo": "Voador",
+    "poder": 45,
+    "precisao": 100,
+    "pp": 25,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "terremoto": {
+    "nome": "Terremoto",
+    "tipo": "Terra",
+    "poder": 70,
+    "precisao": 95,
+    "pp": 10,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "asa_de_aco": {
+    "nome": "Asa de Aço",
+    "tipo": "Aço",
+    "poder": 50,
+    "precisao": 95,
+    "pp": 20,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "pedrada": {
+    "nome": "Pedrada",
+    "tipo": "Rocha",
+    "poder": 50,
+    "precisao": 90,
+    "pp": 15,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "soco_karate": {
+    "nome": "Soco Karatê",
+    "tipo": "Lutador",
+    "poder": 50,
+    "precisao": 100,
+    "pp": 25,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "raio_psiquico": {
+    "nome": "Raio Psíquico",
+    "tipo": "Psíquico",
+    "poder": 60,
+    "precisao": 100,
+    "pp": 20,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "mordida": {
+    "nome": "Mordida",
+    "tipo": "Sombrio",
+    "poder": 50,
+    "precisao": 100,
+    "pp": 25,
+    "prioridade": 0,
+    "gasta_pp": true
+  },
+  "debater": {
+    "nome": "Debater",
+    "tipo": "Normal",
+    "poder": 50,
+    "precisao": 100,
+    "pp": 1,
+    "prioridade": 0,
+    "gasta_pp": false
+  }
+}

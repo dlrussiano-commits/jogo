@@ -1,0 +1,136 @@
+{
+  "campus.tmj": [
+    {
+      "id": "npc_campus_1",
+      "tipo": "npc",
+      "nome": "Estudante do campus",
+      "tile": [
+        19,
+        12
+      ],
+      "olhando": "baixo",
+      "alcance": 0,
+      "cor": [
+        255,
+        150,
+        150
+      ],
+      "falas_antes": [
+        "Ei, calouro! Dá para ver de longe que você chegou agora.",
+        "Um conselho: nunca deixe para estudar na véspera da prova."
+      ],
+      "falas_derrota": [],
+      "falas_depois": [
+        "Ei, calouro! Dá para ver de longe que você chegou agora.",
+        "Um conselho: nunca deixe para estudar na véspera da prova."
+      ],
+      "equipe": []
+    },
+    {
+      "id": "npc_campus_2",
+      "tipo": "npc",
+      "nome": "Estudante perdido",
+      "tile": [
+        10,
+        8
+      ],
+      "olhando": "baixo",
+      "alcance": 0,
+      "cor": [
+        170,
+        255,
+        170
+      ],
+      "falas_antes": [
+        "Estou procurando a minha sala faz meia hora...",
+        "Se você achar, me avisa!"
+      ],
+      "falas_derrota": [],
+      "falas_depois": [
+        "Estou procurando a minha sala faz meia hora...",
+        "Se você achar, me avisa!"
+      ],
+      "equipe": []
+    }
+  ],
+  "interior_teste.tmj": [
+    {
+      "id": "npc_interior_teste_1",
+      "tipo": "npc",
+      "nome": "Atendente da secretaria",
+      "tile": [
+        3,
+        3
+      ],
+      "olhando": "baixo",
+      "alcance": 0,
+      "cor": [
+        255,
+        230,
+        150
+      ],
+      "falas_antes": [
+        "Bem-vindo à secretaria!",
+        "Para sair, é só pisar na porta lá embaixo."
+      ],
+      "falas_derrota": [],
+      "falas_depois": [
+        "Bem-vindo à secretaria!",
+        "Para sair, é só pisar na porta lá embaixo."
+      ],
+      "equipe": []
+    },
+    {
+      "id": "professor_interior_teste",
+      "tipo": "treinador",
+      "nome": "Professor",
+      "tile": [
+        11,
+        5
+      ],
+      "olhando": "baixo",
+      "alcance": 4,
+      "cor": [
+        150,
+        170,
+        255
+      ],
+      "curar_antes": true,
+      "falas_antes": [
+        "Parece que meu último aluno chegou para entregar o projeto. Deu trabalho para fazer, não foi? Bem, antes de você enviar o vídeo e atualizar o readme, eu vou precisar avaliar sua habilidade como treinador. Vamos lá?"
+      ],
+      "falas_derrota": [
+        "Parece que você estava preparado para minha avaliação. Boa sorte com o trabalho, tem até hoje para enviar!"
+      ],
+      "falas_depois": [
+        "Parece que você estava preparado para minha avaliação. Boa sorte com o trabalho, tem até hoje para enviar!"
+      ],
+      "equipe": [
+        {
+          "especie": "hariyama",
+          "nivel": 55
+        },
+        {
+          "especie": "rayquaza",
+          "nivel": 55
+        },
+        {
+          "especie": "metagross",
+          "nivel": 55
+        },
+        {
+          "especie": "blaziken",
+          "nivel": 55
+        },
+        {
+          "especie": "ludicolo",
+          "nivel": 55
+        },
+        {
+          "especie": "deoxys",
+          "nivel": 55
+        }
+      ]
+    }
+  ]
+}

@@ -1,63 +1,9 @@
-   
-                                                                                   
 
-                                              
-                                                                                   
-                                                                                          
-                                                                                         
-
-                                                                                
-                                                
-   
-from dataclasses import dataclass
+from dados import DADOS, Especie, Golpe
 
 
-@dataclass(frozen=True)
-class Golpe:
-    nome: str
-    tipo: str
-    poder: int
-    precisao: int
-    pp: int                            
-    prioridade: int = 0                                                                         
-    gasta_pp: bool = True                                                             
-
-
-GOLPES = {
-    "pancada": Golpe("Pancada", "Normal", 40, 100, 35),
-    "arranhao": Golpe("Arranhão", "Normal", 40, 100, 35),
-    "absorver": Golpe("Absorver", "Planta", 20, 100, 25),
-    "ataque_rapido": Golpe("Ataque Rápido", "Normal", 40, 100, 30, prioridade=1),
-    "investida": Golpe("Investida", "Normal", 40, 95, 35),
-    "ferrao": Golpe("Ferrão", "Veneno", 15, 100, 35),
-    "debater": Golpe("Debater", "Normal", 50, 100, 1, gasta_pp=False),
-}
-
-
-@dataclass(frozen=True)
-class Especie:
-    id: str                                                                   
-    nome: str
-    tipos: tuple
-    base: dict                                                               
-    golpes: tuple                                       
-    taxa_captura: int = 255                                                           
-
-
-ESPECIES = {
-    "treecko": Especie(
-        "treecko", "Treecko", ("Planta",),
-        {"hp": 40, "atq": 45, "def": 35, "atq_esp": 65, "def_esp": 55, "vel": 70},
-        ("pancada", "arranhao", "absorver", "ataque_rapido"),
-        taxa_captura=45,
-    ),
-    "wurmple": Especie(
-        "wurmple", "Wurmple", ("Inseto",),
-        {"hp": 45, "atq": 45, "def": 35, "atq_esp": 20, "def_esp": 30, "vel": 20},
-        ("investida", "ferrao"),
-        taxa_captura=255,
-    ),
-}
+GOLPES = DADOS.golpes
+ESPECIES = DADOS.especies
 
 
 class SlotGolpe:
@@ -99,5 +45,3 @@ class Criatura:
 
 
 
-
-        

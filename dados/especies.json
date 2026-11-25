@@ -1,0 +1,306 @@
+{
+  "treecko": {
+    "id": "treecko",
+    "nome": "Treecko",
+    "tipos": [
+      "Planta"
+    ],
+    "base": {
+      "hp": 40,
+      "atq": 45,
+      "def": 35,
+      "atq_esp": 65,
+      "def_esp": 55,
+      "vel": 70
+    },
+    "golpes": [
+      "folha_navalha",
+      "absorver",
+      "ataque_rapido",
+      "arranhao"
+    ],
+    "taxa_captura": 45
+  },
+  "wurmple": {
+    "id": "wurmple",
+    "nome": "Wurmple",
+    "tipos": [
+      "Inseto"
+    ],
+    "base": {
+      "hp": 45,
+      "atq": 45,
+      "def": 35,
+      "atq_esp": 20,
+      "def_esp": 30,
+      "vel": 20
+    },
+    "golpes": [
+      "investida",
+      "picada",
+      "ferrao"
+    ],
+    "taxa_captura": 255
+  },
+  "sceptile": {
+    "id": "sceptile",
+    "nome": "Sceptile",
+    "tipos": [
+      "Planta"
+    ],
+    "base": {
+      "hp": 70,
+      "atq": 85,
+      "def": 65,
+      "atq_esp": 105,
+      "def_esp": 85,
+      "vel": 120
+    },
+    "golpes": [
+      "folha_navalha",
+      "absorver",
+      "ataque_rapido",
+      "arranhao"
+    ]
+  },
+  "salamence": {
+    "id": "salamence",
+    "nome": "Salamence",
+    "tipos": [
+      "Dragão",
+      "Voador"
+    ],
+    "base": {
+      "hp": 95,
+      "atq": 135,
+      "def": 80,
+      "atq_esp": 110,
+      "def_esp": 80,
+      "vel": 100
+    },
+    "golpes": [
+      "sopro_dragao",
+      "ataque_asa",
+      "brasa",
+      "investida"
+    ]
+  },
+  "sharpedo": {
+    "id": "sharpedo",
+    "nome": "Sharpedo",
+    "tipos": [
+      "Água",
+      "Sombrio"
+    ],
+    "base": {
+      "hp": 70,
+      "atq": 120,
+      "def": 40,
+      "atq_esp": 95,
+      "def_esp": 40,
+      "vel": 95
+    },
+    "golpes": [
+      "jato_dagua",
+      "mordida",
+      "ataque_rapido",
+      "arranhao"
+    ]
+  },
+  "flygon": {
+    "id": "flygon",
+    "nome": "Flygon",
+    "tipos": [
+      "Terra",
+      "Dragão"
+    ],
+    "base": {
+      "hp": 80,
+      "atq": 100,
+      "def": 80,
+      "atq_esp": 80,
+      "def_esp": 80,
+      "vel": 100
+    },
+    "golpes": [
+      "terremoto",
+      "sopro_dragao",
+      "ataque_asa",
+      "arranhao"
+    ]
+  },
+  "aggron": {
+    "id": "aggron",
+    "nome": "Aggron",
+    "tipos": [
+      "Aço",
+      "Rocha"
+    ],
+    "base": {
+      "hp": 70,
+      "atq": 110,
+      "def": 180,
+      "atq_esp": 60,
+      "def_esp": 60,
+      "vel": 50
+    },
+    "golpes": [
+      "pedrada",
+      "asa_de_aco",
+      "pancada",
+      "soco_karate"
+    ]
+  },
+  "manectric": {
+    "id": "manectric",
+    "nome": "Manectric",
+    "tipos": [
+      "Elétrico"
+    ],
+    "base": {
+      "hp": 70,
+      "atq": 75,
+      "def": 60,
+      "atq_esp": 105,
+      "def_esp": 60,
+      "vel": 105
+    },
+    "golpes": [
+      "choque_do_trovao",
+      "ataque_rapido",
+      "mordida",
+      "pancada"
+    ]
+  },
+  "hariyama": {
+    "id": "hariyama",
+    "nome": "Hariyama",
+    "tipos": [
+      "Lutador"
+    ],
+    "base": {
+      "hp": 144,
+      "atq": 120,
+      "def": 60,
+      "atq_esp": 40,
+      "def_esp": 60,
+      "vel": 50
+    },
+    "golpes": [
+      "soco_karate",
+      "pedrada",
+      "pancada",
+      "ataque_rapido"
+    ]
+  },
+  "rayquaza": {
+    "id": "rayquaza",
+    "nome": "Rayquaza",
+    "tipos": [
+      "Dragão",
+      "Voador"
+    ],
+    "base": {
+      "hp": 105,
+      "atq": 150,
+      "def": 90,
+      "atq_esp": 150,
+      "def_esp": 90,
+      "vel": 95
+    },
+    "golpes": [
+      "sopro_dragao",
+      "ataque_asa",
+      "terremoto",
+      "brasa"
+    ]
+  },
+  "metagross": {
+    "id": "metagross",
+    "nome": "Metagross",
+    "tipos": [
+      "Aço",
+      "Psíquico"
+    ],
+    "base": {
+      "hp": 80,
+      "atq": 135,
+      "def": 130,
+      "atq_esp": 95,
+      "def_esp": 90,
+      "vel": 70
+    },
+    "golpes": [
+      "asa_de_aco",
+      "raio_psiquico",
+      "soco_karate",
+      "pancada"
+    ]
+  },
+  "blaziken": {
+    "id": "blaziken",
+    "nome": "Blaziken",
+    "tipos": [
+      "Fogo",
+      "Lutador"
+    ],
+    "base": {
+      "hp": 80,
+      "atq": 120,
+      "def": 70,
+      "atq_esp": 110,
+      "def_esp": 70,
+      "vel": 80
+    },
+    "golpes": [
+      "brasa",
+      "soco_karate",
+      "pancada",
+      "ataque_rapido"
+    ]
+  },
+  "ludicolo": {
+    "id": "ludicolo",
+    "nome": "Ludicolo",
+    "tipos": [
+      "Água",
+      "Planta"
+    ],
+    "base": {
+      "hp": 80,
+      "atq": 70,
+      "def": 70,
+      "atq_esp": 90,
+      "def_esp": 100,
+      "vel": 70
+    },
+    "golpes": [
+      "jato_dagua",
+      "folha_navalha",
+      "absorver",
+      "ataque_rapido"
+    ]
+  },
+  "deoxys": {
+    "id": "deoxys",
+    "nome": "Deoxys",
+    "tipos": [
+      "Psíquico"
+    ],
+    "base": {
+      "hp": 50,
+      "atq": 150,
+      "def": 50,
+      "atq_esp": 150,
+      "def_esp": 50,
+      "vel": 150
+    },
+    "golpes": [
+      "raio_psiquico",
+      "choque_do_trovao",
+      "mordida",
+      "ataque_rapido",
+      "pancada"
+    ]
+  }
+}

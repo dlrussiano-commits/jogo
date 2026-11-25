@@ -1,0 +1,26 @@
+{
+  "inicio": {
+    "mapa": "praca_inicial.tmj",
+    "tile": [
+      14,
+      27
+    ],
+    "olhando": "baixo",
+    "equipe": [
+      {
+        "especie": "sceptile",
+        "nivel": 52,
+        "progresso_exp": 0.35
+      }
+    ],
+    "mochila": {
+      "bola": 10
+    }
+  },
+  "itens": {
+    "bola": {
+      "nome": "Bola",
+      "bonus": 1.0
+    }
+  }
+}

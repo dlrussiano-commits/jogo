@@ -1,0 +1,67 @@
+{
+  "conhecidos": [
+    "Dragão",
+    "Elétrico",
+    "Fogo",
+    "Gelo",
+    "Inseto",
+    "Normal",
+    "Planta",
+    "Psíquico",
+    "Sombrio",
+    "Veneno",
+    "Água",
+    "Voador",
+    "Terra",
+    "Aço",
+    "Rocha",
+    "Lutador"
+  ],
+  "eficacia": [
+    {
+      "ataque": "Planta",
+      "defesa": "Planta",
+      "multiplicador": 0.5
+    },
+    {
+      "ataque": "Planta",
+      "defesa": "Inseto",
+      "multiplicador": 0.5
+    },
+    {
+      "ataque": "Planta",
+      "defesa": "Veneno",
+      "multiplicador": 0.5
+    },
+    {
+      "ataque": "Inseto",
+      "defesa": "Planta",
+      "multiplicador": 2.0
+    },
+    {
+      "ataque": "Inseto",
+      "defesa": "Veneno",
+      "multiplicador": 0.5
+    },
+    {
+      "ataque": "Veneno",
+      "defesa": "Planta",
+      "multiplicador": 2.0
+    },
+    {
+      "ataque": "Veneno",
+      "defesa": "Veneno",
+      "multiplicador": 0.5
+    }
+  ],
+  "especiais": [
+    "Dragão",
+    "Elétrico",
+    "Fogo",
+    "Gelo",
+    "Planta",
+    "Psíquico",
+    "Sombrio",
+    "Água"
+  ]
+}
